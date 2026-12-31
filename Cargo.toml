@@ -1,0 +1,14 @@
+[package]
+name = "spasim-gpu"
+version = "0.1.0"
+edition = "2021"
+description = "Digest-defined simulation: the frozen spasim-gpu-spec/v1, its zero-dep CPU reference, and the golden-KAT harness (10/10 bit-exact, CUDA sm_110a existence proof)"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/SuperInstance/spasim-gpu"
+readme = "README.md"
+keywords = ["simulation", "determinism", "kat", "sha256", "reproducibility"]
+categories = ["science", "algorithms", "development-tools::testing"]
+exclude = [".git", ".gitignore"]
+
+[profile.release]
+lto = true
